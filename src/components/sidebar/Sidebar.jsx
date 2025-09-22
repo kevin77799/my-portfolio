@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import "./Sidebar.css";
-import Logo from "../../assets/logo.svg";
-import LightLogo from "../../assets/light-logo.svg";
+import ProfileLogo from "../../assets/profile.png"; // Import your profile picture
 
 import {
     RiHome2Line,
@@ -9,7 +8,7 @@ import {
     RiBriefcase2Line,
     RiStackLine,
     RiChat3Line,
-    RiFileList3Line, // Icon for services
+    RiFileList3Line,
     RiMoonLine,
     RiSunLine,
     RiMenu2Line,
@@ -22,7 +21,7 @@ const Sidebar = (props) => {
         <>
             <aside className={toggle ? 'aside show-menu' : 'aside'}>
                 <a href="#home" className="nav__logo">
-                    <img src={props.theme === 'light' ? LightLogo : Logo} alt="logo" />
+                    <img src={ProfileLogo} alt="logo" /> {/* Use your profile picture here */}
                 </a>
 
                 <nav className="nav">
