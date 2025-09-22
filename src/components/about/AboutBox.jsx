@@ -23,7 +23,7 @@ const AboutBox = () => {
             <div className="about__box">
                 <RiBriefcase2Line className='about__icon' />
                 <div>
-                    <h3 className="about__title">2</h3>
+                    <h3 className="about__title">3</h3>
                     <span className="about__subtitle">Internships</span>
                 </div>
             </div>
