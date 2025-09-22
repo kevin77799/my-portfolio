@@ -8,23 +8,23 @@ const data = [
     {
         id: 1,
         image: Image1,
-        title: "Responsive design",
+        title: "Agentic AI Development",
         description:
-            "Ensuring that the website/mobile app is responsive across all platforms",
+            "Designing and building intelligent AI agents using LLMs, LangChain, and custom toolchains to automate complex tasks.",
     },
     {
         id: 2,
         image: Image2,
-        title: "Web Development",
+        title: "Cloud Solutions (AWS)",
         description:
-            "Ensuring that that a website meets the correct standards, and also ensuring it's well maintained",
+            "Leveraging AWS cloud services for deploying, managing, and scaling robust and secure backend applications.",
     },
     {
         id: 3,
         image: Image3,
-        title: "Mobile Development",
+        title: "Full Stack Development",
         description:
-            "Ensuring that a mobile app meets the correct standards, and also ensuring it's well maintained",
+            "Creating high-performance, scalable APIs and user-friendly frontends using Python, FastAPI, and modern JavaScript frameworks.",
     },
 ];
 

@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { toast, ToastContainer } from "react-toastify";
 import emailjs from "@emailjs/browser";
+import ProfileImage from '../../assets/profile.png'; // Import your photo
 
 import "./Contact.css";
 import "react-toastify/dist/ReactToastify.css";
@@ -53,9 +54,10 @@ const Contact = (props) => {
 
             <div className="contact__container grid">
                 <div className="contact__info">
-                    <h3 className="contact__title">Let's talk about everything!</h3>
+                    <img src={ProfileImage} alt="Kevin J" className="contact__img" />
+                    <h3 className="contact__title">Let's talk!</h3>
                     <p className="contact__details">
-                        Don't like forms? Send me an email. 👋
+                        Interested in my work or have a question? Don't hesitate to reach out. You can also send me a direct email. 👋
                     </p>
                 </div>
 

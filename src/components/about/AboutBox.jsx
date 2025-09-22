@@ -1,46 +1,34 @@
-import React from 'react'
-import { RiFireLine, RiCupLine, RiGroupLine, RiTrophyLine } from 'react-icons/ri';
+import React from 'react';
+import { RiAwardLine, RiBriefcase2Line, RiStackLine } from 'react-icons/ri';
 
 const AboutBox = () => {
     return (
         <div className="about__boxes grid">
             <div className="about__box">
-                <RiFireLine className='about__icon' />
-
+                <RiStackLine className='about__icon' />
                 <div>
-                    <h3 className="about__title">6</h3>
-                    <span className="about__subtitle">Years of Experience</span>
+                    <h3 className="about__title">10+</h3>
+                    <span className="about__subtitle">Completed Projects</span>
                 </div>
             </div>
 
             <div className="about__box">
-                <RiCupLine className='about__icon' />
-
+                <RiAwardLine className='about__icon' />
                 <div>
-                    <h3 className="about__title">31</h3>
-                    <span className="about__subtitle">Github Repositories</span>
+                    <h3 className="about__title">1</h3>
+                    <span className="about__subtitle">AWS Certification</span>
                 </div>
             </div>
 
             <div className="about__box">
-                <RiGroupLine className='about__icon' />
-
+                <RiBriefcase2Line className='about__icon' />
                 <div>
-                    <h3 className="about__title">3</h3>
-                    <span className="about__subtitle">Launched Projects</span>
-                </div>
-            </div>
-
-            <div className="about__box">
-                <RiTrophyLine className='about__icon' />
-
-                <div>
-                    <h3 className="about__title">100</h3>
-                    <span className="about__subtitle">Code Quality</span>
+                    <h3 className="about__title">2</h3>
+                    <span className="about__subtitle">Internships</span>
                 </div>
             </div>
         </div>
     )
 }
 
-export default AboutBox
+export default AboutBox;

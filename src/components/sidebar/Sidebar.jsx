@@ -8,14 +8,12 @@ import {
     RiUser3Line,
     RiBriefcase2Line,
     RiStackLine,
-    RiDraftLine,
     RiChat3Line,
-    RiFileList3Line,
+    RiFileList3Line, // Icon for services
     RiMoonLine,
     RiSunLine,
     RiMenu2Line,
 } from "react-icons/ri";
-
 
 const Sidebar = (props) => {
     const [toggle, showMenu] = useState(false);
@@ -57,12 +55,6 @@ const Sidebar = (props) => {
                             <li className="nav__item">
                                 <a href="#portfolio" className="nav__link">
                                     <RiStackLine />
-                                </a>
-                            </li>
-
-                            <li className="nav__item">
-                                <a href="#blog" className="nav__link">
-                                    <RiDraftLine />
                                 </a>
                             </li>
 

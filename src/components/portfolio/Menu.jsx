@@ -1,40 +1,32 @@
-import Work1 from "../../assets/native-jobs.png";
-import Work2 from "../../assets/cryptoverse.png";
-import Work3 from "../../assets/travel.png";
-import Work4 from "../../assets/blog-1.svg";
+import Work1 from "../../assets/teachmate.png";
+import Work2 from "../../assets/cybersecurity-dashboard.png";
+import Work3 from "../../assets/student-analyzer.png";
 
 const Menu = [
 	{
 		id: 1,
 		image: Work1,
-		title: "React Native Jobs App",
-		category: ["Frontend", "React"],
-		repositoryUrl: "https://github.com/GregSithole/react-native-jobs"
+		title: "Teachmate-AGENT",
+		category: ["Agentic AI", "Full-Stack"],
+		url: "", // Add link to live demo if you have one
+		repositoryUrl: "https://github.com/kevin77799/Teachmate-AGENT"
 	},
 	{
 		id: 2,
 		image: Work2,
-		title: "Cryptoverse",
-		category: ["Frontend", "React"],
-		url: "https://cryptoverse.gregsithole.com",
-		repositoryUrl: "https://github.com/GregSithole/crypto-app"
+		title: "Cybersecurity AI Dashboard",
+		category: ["Data Science", "AI"],
+		url: "", // Add link to live demo if you have one
+		repositoryUrl: "https://github.com/kevin77799/cybersecurity-ai-dashboard"
 	},
 	{
 		id: 3,
 		image: Work3,
-		title: "Travel Advisor",
-		category: ["Frontend"],
-		url: "https://travel.gregsithole.com",
-		repositoryUrl: "https://github.com/GregSithole/travel-advisor"
+		title: "Agentic AI Student Analysis",
+		category: ["Agentic AI", "Data Science"],
+		url: "", // Add link to live demo if you have one
+		repositoryUrl: "https://github.com/kevin77799/agentic-ai-student-analyzer"
 	},
-	{
-		id: 4,
-		image: Work4,
-		title: "Wallhaven CLI",
-		category: ["Backend"],
-		url: "https://www.npmjs.com/package/wallhaven-cli",
-		repositoryUrl: "https://github.com/GregSithole/wallhaven-cli"
-	}
 ];
 
 export default Menu;
