@@ -1,4 +1,5 @@
 import './App.css';
+import { Analytics } from '@vercel/analytics/react'; // Import Vercel Analytics
 import Sidebar from './components/sidebar/Sidebar';
 import Home from './components/home/Home';
 import About from './components/about/About';
@@ -19,6 +20,7 @@ function App() {
 
     return (
         <div className="app" data-theme={theme}>
+            <Analytics /> {/* Add this line */}
             <Sidebar theme={theme} switchTheme={switchTheme} />
             <main className='main'>
                 <Home />
